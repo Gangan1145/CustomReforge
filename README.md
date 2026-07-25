@@ -99,6 +99,6 @@
 
 ## 反馈
 
-- **优先提交 Issue 至**：[共同维护的插件库](https://github.com/UnrealMultiple/TShockPlugin)
+- **优先提交 Issue ：(https://github.com/UnrealMultiple/TShockPlugin)](https://github.com/Gangan1145/CustomReforge.git)
 - **次优先**：TShock官方群：`816771079`
 - **国内社区**：`trhub.cn`、`bbstr.net`、`tr.monika.love`
